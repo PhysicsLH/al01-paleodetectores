@@ -16,4 +16,4 @@ Me interesó explorar cómo el tiempo y la temperatura pueden afectar la conserv
 
 En el escenario B, después de 500 millones de años, la fracción conservada fue 46.29 % a 20 °C constantes y 31.50 % cuando se incluyó un intervalo de 100 millones de años a 35 °C. La simulación Monte Carlo produjo 32.30 % para este último caso.
 
-Los parámetros son ilustrativos. El cuaderno contiene las ecuaciones empleadas, los resultados y las referencias en formato IEEE.
+
